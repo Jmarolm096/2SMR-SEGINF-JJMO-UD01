@@ -26,8 +26,8 @@ Su dificultad viene por el posicionamiento de dicho carácter, por su frecuencia
 ```
 (comandos usados)
 ```
-- **¿Qué algoritmo indica el archivo cifrado?:** 
-- **Problema al enviarlo a otra persona:**
+- **¿Qué algoritmo indica el archivo cifrado?:** AES With 256-bit 
+- **Problema al enviarlo a otra persona:** Qué no ha se puede llegar a transferir por cualquier medio, ha de ser a través de un **canal seguro** con la clave de descrifrado.
 
 ![tarea3](tarea3.png)
 
